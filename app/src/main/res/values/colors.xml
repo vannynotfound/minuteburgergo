@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Figma palette: no other hues. -->
+<resources>
+    <color name="primary">#F6BF2E</color>
+    <color name="logo">#FAD000</color>
+    <color name="accent">#FF4A0A</color>
+    <color name="page">#FFFCEB</color>
+    <color name="card">#FFF6DC</color>
+    <color name="border">#EBD9A8</color>
+    <color name="text">#4A2C17</color>
+    <color name="muted">#7A5A44</color>
+    <color name="deep">#3E1405</color>
+    <color name="white">#FFFFFF</color>
+    <color name="scrim">#663E1405</color>
+</resources>
