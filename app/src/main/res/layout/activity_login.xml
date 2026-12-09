@@ -15,8 +15,8 @@
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:cardBackgroundColor="@color/primary"
-            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/card"
+            app:cardElevation="0dp"
             app:shapeAppearance="@style/Shape.TopBar"
             app:strokeWidth="0dp">
 

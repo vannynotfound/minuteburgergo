@@ -41,10 +41,10 @@
 
             <ImageButton android:id="@+id/minus" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_outline" android:contentDescription="@string/decrease" android:padding="6dp" android:scaleType="fitCenter" android:src="@drawable/ic_minus" app:tint="@color/text" />
             <TextView android:id="@+id/quantity" style="@style/Text.HeadingS" android:layout_width="32dp" android:layout_height="wrap_content" android:gravity="center" />
-            <ImageButton android:id="@+id/plus" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_primary" android:contentDescription="@string/increase" android:padding="6dp" android:scaleType="fitCenter" android:src="@drawable/ic_plus" app:tint="@color/text" />
+            <ImageButton android:id="@+id/plus" android:layout_width="28dp" android:layout_height="28dp" android:background="@drawable/bg_circle_primary" android:contentDescription="@string/increase" android:padding="6dp" android:scaleType="fitCenter" android:src="@drawable/ic_plus" app:tint="@color/on_primary" />
         </LinearLayout>
 
-        <TextView android:id="@+id/unavailable" style="@style/Text.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/unavailable_remove" android:textColor="@color/accent" android:visibility="gone" />
+        <TextView android:id="@+id/unavailable" style="@style/Text.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="@string/unavailable_remove" android:textColor="@color/danger" android:visibility="gone" />
     </LinearLayout>
 
     <LinearLayout

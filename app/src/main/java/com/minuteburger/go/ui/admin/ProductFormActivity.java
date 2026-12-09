@@ -134,7 +134,7 @@ public class ProductFormActivity extends BaseActivity {
             image.setImageTintList(null);
             Ui.productImage(image, imageUrl, original == null ? null : original.category, true);
             title.setText(R.string.change_photo);
-            title.setTextColor(Ui.color(this, R.color.accent));
+            title.setTextColor(Ui.color(this, R.color.primary));
             hint.setVisibility(View.GONE);
         } else {
             Glide.with(image).clear(image);

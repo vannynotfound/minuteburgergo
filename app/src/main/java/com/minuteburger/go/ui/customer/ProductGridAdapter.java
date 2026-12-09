@@ -52,6 +52,7 @@ public class ProductGridAdapter extends RecyclerView.Adapter<ProductGridAdapter.
         h.unavailable.setVisibility(p.isAvailable ? View.GONE : View.VISIBLE);
         h.add.setEnabled(p.isAvailable);
         h.add.setBackgroundResource(p.isAvailable ? R.drawable.bg_circle_primary : R.drawable.bg_circle_outline);
+        h.add.setImageTintList(android.content.res.ColorStateList.valueOf(Ui.color(h.itemView.getContext(), p.isAvailable ? R.color.on_primary : R.color.muted)));
         h.add.setAlpha(p.isAvailable ? 1f : 0.5f);
         h.add.setOnClickListener(v -> listener.onAdd(p));
         h.itemView.setOnClickListener(v -> listener.onOpen(p));

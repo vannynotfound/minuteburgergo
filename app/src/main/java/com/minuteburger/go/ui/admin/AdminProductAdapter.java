@@ -49,7 +49,7 @@ public class AdminProductAdapter extends RecyclerView.Adapter<AdminProductAdapte
         Ui.productImage(h.image, p.imageUrl, p.category, p.isAvailable);
         h.name.setText(p.name);
         h.price.setText(Format.money(p.price));
-        h.price.setTextColor(Ui.color(h.itemView.getContext(), p.isAvailable ? R.color.text : R.color.accent));
+        h.price.setTextColor(Ui.color(h.itemView.getContext(), p.isAvailable ? R.color.text : R.color.danger));
         h.available.setOnCheckedChangeListener(null);
         h.available.setChecked(p.isAvailable);
         h.label.setText(p.isAvailable ? R.string.available : R.string.unavailable);

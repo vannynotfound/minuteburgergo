@@ -58,8 +58,8 @@ public class EmployeeHomeFragment extends Fragment {
         statNew = view.findViewById(R.id.stat_new);
         statPreparing = view.findViewById(R.id.stat_preparing);
         statReady = view.findViewById(R.id.stat_ready);
-        Stats.style(statNew, R.drawable.bg_stat_primary, R.color.text, R.color.text, getString(R.string.new_orders));
-        Stats.style(statPreparing, R.drawable.bg_stat_deep, R.color.primary, R.color.card, getString(R.string.status_preparing));
+        Stats.style(statNew, R.drawable.bg_stat_primary, R.color.on_primary, R.color.on_primary, getString(R.string.new_orders));
+        Stats.style(statPreparing, R.drawable.bg_stat_deep, R.color.secondary, R.color.card, getString(R.string.status_preparing));
         Stats.style(statReady, R.drawable.bg_card_plain, R.color.text, R.color.muted, getString(R.string.status_ready));
         View.OnClickListener toOrders = v -> ((TabsActivity) requireActivity()).selectTab(R.id.tab_orders);
         statNew.setOnClickListener(toOrders);
@@ -68,7 +68,7 @@ public class EmployeeHomeFragment extends Fragment {
 
         empty = view.findViewById(R.id.empty);
         refresh = view.findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::load);
         adapter = new OrderAdapter(true, o -> startActivity(
                 new Intent(requireContext(), OrderDetailActivity.class).putExtra(OrderDetailActivity.EXTRA_ID, o.id)));

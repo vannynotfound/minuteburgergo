@@ -61,7 +61,7 @@ public class OrderDetailActivity extends BaseActivity {
         admin = user != null && user.isAdmin();
 
         refresh = findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::load);
         next = findViewById(R.id.next);
         nextNote = findViewById(R.id.next_note);
@@ -148,7 +148,7 @@ public class OrderDetailActivity extends BaseActivity {
     /** The four progress segments; a step forward animates its color (the "Preparing → Ready" motion). */
     private void segments(int step) {
         int[] ids = {R.id.seg1, R.id.seg2, R.id.seg3, R.id.seg4};
-        int on = Ui.color(this, R.color.accent), off = Ui.color(this, R.color.border);
+        int on = Ui.color(this, R.color.primary), off = Ui.color(this, R.color.border);
         for (int i = 0; i < ids.length; i++) {
             View seg = findViewById(ids[i]);
             GradientDrawable bg = (GradientDrawable) seg.getBackground().mutate();

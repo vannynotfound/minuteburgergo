@@ -27,7 +27,7 @@
             android:fontFamily="@font/poppins_bold" app:fontFamily="@font/poppins_bold"
             android:letterSpacing="0.06"
             android:text="@string/tagline"
-            android:textColor="@color/deep" />
+            android:textColor="@color/on_primary" />
     </LinearLayout>
 
     <LinearLayout

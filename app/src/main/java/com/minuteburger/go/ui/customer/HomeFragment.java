@@ -63,7 +63,7 @@ public class HomeFragment extends Fragment {
                 .avatar(user, v -> main().selectTab(R.id.tab_profile));
 
         refresh = view.findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::loadProducts);
         chips = view.findViewById(R.id.categories);
         empty = view.findViewById(R.id.empty);

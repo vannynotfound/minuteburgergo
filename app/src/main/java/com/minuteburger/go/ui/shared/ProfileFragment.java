@@ -71,7 +71,7 @@ public class ProfileFragment extends Fragment {
         Ui.bigAvatar(view.findViewById(R.id.avatar), user);
         ((TextView) view.findViewById(R.id.name)).setText(user.fullName);
         TextView role = view.findViewById(R.id.role);
-        Ui.pill(role, user.role, R.color.primary, R.color.text);
+        Ui.pill(role, user.role.isEmpty() ? user.role : Character.toUpperCase(user.role.charAt(0)) + user.role.substring(1), R.color.secondary, R.color.deep);
 
         LinearLayout info = view.findViewById(R.id.info);
         info.removeAllViews();

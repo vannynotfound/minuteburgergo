@@ -16,7 +16,7 @@
         android:background="@drawable/bg_circle_primary"
         android:importantForAccessibility="no"
         android:padding="8dp"
-        app:tint="@color/text" />
+        app:tint="@color/on_primary" />
 
     <LinearLayout
         android:layout_width="0dp"

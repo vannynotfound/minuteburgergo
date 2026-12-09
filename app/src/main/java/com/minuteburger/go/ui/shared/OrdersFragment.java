@@ -27,7 +27,6 @@ import com.minuteburger.go.util.Format;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 
 import retrofit2.Call;
 
@@ -76,7 +75,7 @@ public class OrdersFragment extends Fragment {
         new TopBar(view.findViewById(R.id.top_bar)).title(title);
 
         refresh = view.findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::reload);
         empty = view.findViewById(R.id.empty);
 
@@ -185,7 +184,7 @@ public class OrdersFragment extends Fragment {
             }
         } else {
             if (filter != null) {
-                String label = Format.statusLabel(filter).toUpperCase(Locale.ROOT);
+                String label = Format.statusLabel(filter);
                 rows.add(loaded.isEmpty() ? label : label + " · " + loaded.size() + (nextCursor != null ? "+" : ""));
             }
             rows.addAll(loaded);

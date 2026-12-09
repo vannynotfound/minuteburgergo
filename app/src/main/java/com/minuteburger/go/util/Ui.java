@@ -36,19 +36,19 @@ public final class Ui {
     }
 
     /**
-     * Status pill colors from the design: Pending muted brown, Confirmed yellow,
-     * Preparing orange, Ready logo-yellow with a dark outline and a check.
+     * Status pill colors from the Mark's Eatery design: soft tints with dark text,
+     * Ready gets a check.
      */
     public static void statusPill(TextView pill, String status) {
         Context c = pill.getContext();
         int bg, fg;
         Drawable check = null;
         switch (status == null ? "" : status) {
-            case "pending": bg = R.color.muted; fg = R.color.white; break;
-            case "confirmed": bg = R.color.primary; fg = R.color.text; break;
-            case "preparing": bg = R.color.accent; fg = R.color.white; break;
+            case "pending": bg = R.color.tint_muted; fg = R.color.text; break;
+            case "confirmed": bg = R.color.secondary; fg = R.color.deep; break;
+            case "preparing": bg = R.color.tint_accent; fg = R.color.text; break;
             case "ready_for_pickup":
-                bg = R.color.logo; fg = R.color.text;
+                bg = R.color.primary; fg = R.color.on_primary;
                 check = ContextCompat.getDrawable(c, R.drawable.ic_check);
                 break;
             default: bg = R.color.border; fg = R.color.text;
@@ -58,7 +58,7 @@ public final class Ui {
             check = check.mutate();
             int size = dp(c, 12);
             check.setBounds(0, 0, size, size);
-            check.setTint(color(c, R.color.text));
+            check.setTint(color(c, fg));
         }
         pill.setCompoundDrawablesRelative(check, null, null, null);
         pill.setCompoundDrawablePadding(dp(c, 4));

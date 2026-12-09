@@ -42,7 +42,7 @@ public class OrderTrackingActivity extends BaseActivity {
         bottomInset(findViewById(R.id.scroll));
         orderId = getIntent().getLongExtra(EXTRA_ID, 0);
         refresh = findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::load);
     }
 

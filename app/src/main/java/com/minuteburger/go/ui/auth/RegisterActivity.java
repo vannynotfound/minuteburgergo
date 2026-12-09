@@ -44,7 +44,7 @@ public class RegisterActivity extends BaseActivity {
         SpannableStringBuilder s = new SpannableStringBuilder(getString(R.string.have_account)).append(' ');
         int start = s.length();
         s.append(getString(R.string.log_in_link));
-        s.setSpan(new ForegroundColorSpan(Ui.color(this, R.color.accent)), start, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        s.setSpan(new ForegroundColorSpan(Ui.color(this, R.color.primary)), start, s.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         goLogin.setText(s);
         goLogin.setOnClickListener(v -> finish());
     }

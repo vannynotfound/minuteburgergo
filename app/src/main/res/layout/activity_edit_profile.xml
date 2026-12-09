@@ -66,7 +66,7 @@
                 android:paddingEnd="14dp"
                 android:paddingBottom="12dp">
 
-                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_circle_primary" android:importantForAccessibility="no" android:padding="8dp" android:src="@drawable/ic_lock" app:tint="@color/text" />
+                <ImageView android:layout_width="34dp" android:layout_height="34dp" android:background="@drawable/bg_circle_primary" android:importantForAccessibility="no" android:padding="8dp" android:src="@drawable/ic_lock" app:tint="@color/on_primary" />
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:layout_weight="1" android:orientation="vertical">
                     <TextView style="@style/Text.HeadingS" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change_password" android:textSize="13sp" />
                     <TextView style="@style/Text.Caption" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/change_password_body" />

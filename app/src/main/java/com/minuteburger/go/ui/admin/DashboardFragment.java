@@ -51,7 +51,7 @@ public class DashboardFragment extends Fragment {
         statOrders = view.findViewById(R.id.stat_orders);
         statProducts = view.findViewById(R.id.stat_products);
         statUnavailable = view.findViewById(R.id.stat_unavailable);
-        Stats.style(statOrders, R.drawable.bg_stat_primary, R.color.text, R.color.text, getString(R.string.total_orders));
+        Stats.style(statOrders, R.drawable.bg_stat_primary, R.color.on_primary, R.color.on_primary, getString(R.string.total_orders));
         Stats.style(statProducts, R.drawable.bg_card_plain, R.color.primary, R.color.muted, getString(R.string.total_products));
         Stats.style(statUnavailable, R.drawable.bg_stat_deep, R.color.white, R.color.card, getString(R.string.unavailable_items));
 
@@ -62,7 +62,7 @@ public class DashboardFragment extends Fragment {
 
         empty = view.findViewById(R.id.empty);
         refresh = view.findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::load);
         adapter = new OrderAdapter(true, o -> startActivity(
                 new Intent(requireContext(), OrderDetailActivity.class).putExtra(OrderDetailActivity.EXTRA_ID, o.id)));

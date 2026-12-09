@@ -55,7 +55,7 @@ public class AdminProductsFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle state) {
         new TopBar(view.findViewById(R.id.top_bar)).title(R.string.tab_products);
         refresh = view.findViewById(R.id.refresh);
-        refresh.setColorSchemeResources(R.color.accent);
+        refresh.setColorSchemeResources(R.color.primary);
         refresh.setOnRefreshListener(this::load);
         chips = view.findViewById(R.id.categories);
         search = view.findViewById(R.id.search);
